@@ -1,0 +1,40 @@
+{
+  "invoice_number": "123100401",
+  "invoice_date": "2024-03-01",
+  "subtotal": "381,12 €",
+  "taxes": "72,41 €",
+  "discount": "",
+  "grandtotal": "453,53 €",
+  "total_due_amount": "453,53 €",
+  "work_or_equipment_details": [
+    {
+      "description": "Basic Fee wmView",
+      "quantity": "1",
+      "unit_price": "130,00 €",
+      "cost": "130,00 €"
+    },
+    {
+      "description": "Transaction Fee T1",
+      "quantity": "14",
+      "unit_price": "0,58 €",
+      "cost": "8,12 €"
+    },
+    {
+      "description": "Transaction Fee T3",
+      "quantity": "162",
+      "unit_price": "1,50 €",
+      "cost": "243,00 €"
+    }
+  ],
+  "contact_information": {
+    "name": "CPB SOFTWARE (GERMANY) GMBH",
+    "email": "germany@cpb-software.com",
+    "phone": "+49 9371 9786 0",
+    "address": "Im Bruch 3, 63897 Miltenberg"
+  },
+  "bank_details": {
+    "bank_name": "",
+    "account_number": "DE29 1234 5678 9012 3456 78",
+    "account_holder_name": ""
+  }
+}

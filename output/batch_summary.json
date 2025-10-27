@@ -1,0 +1,229 @@
+{
+  "total_files": 3,
+  "successful": 3,
+  "failed": 0,
+  "results": {
+    "invoice.pdf": {
+      "status": "success",
+      "data": {
+        "invoice_number": "123100401",
+        "invoice_date": "2024-03-01",
+        "subtotal": "381,12 €",
+        "taxes": "72,41 €",
+        "discount": "",
+        "grandtotal": "453,53 €",
+        "total_due_amount": "453,53 €",
+        "work_or_equipment_details": [
+          {
+            "description": "Basic Fee wmView",
+            "quantity": "1",
+            "unit_price": "130,00 €",
+            "cost": "130,00 €"
+          },
+          {
+            "description": "Basis fee for additional user accounts",
+            "quantity": "0",
+            "unit_price": "10,00 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Basic Fee wmPos",
+            "quantity": "0",
+            "unit_price": "50,00 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Basic Fee wmGuide",
+            "quantity": "0",
+            "unit_price": "1.000,00 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Change of user accounts",
+            "quantity": "0",
+            "unit_price": "10,00 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee T1",
+            "quantity": "14",
+            "unit_price": "0,58 €",
+            "cost": "8,12 €"
+          },
+          {
+            "description": "Transaction Fee T2",
+            "quantity": "0",
+            "unit_price": "0,70 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee T3",
+            "quantity": "162",
+            "unit_price": "1,50 €",
+            "cost": "243,00 €"
+          },
+          {
+            "description": "Transaction Fee T4",
+            "quantity": "0",
+            "unit_price": "0,50 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee T5",
+            "quantity": "0",
+            "unit_price": "0,80 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee T6",
+            "quantity": "0",
+            "unit_price": "1,80 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G1",
+            "quantity": "0",
+            "unit_price": "0,30 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G2",
+            "quantity": "0",
+            "unit_price": "0,30 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G3",
+            "quantity": "0",
+            "unit_price": "0,40 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G4",
+            "quantity": "0",
+            "unit_price": "0,40 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G5",
+            "quantity": "0",
+            "unit_price": "0,30 €",
+            "cost": "0,00 €"
+          },
+          {
+            "description": "Transaction Fee G6",
+            "quantity": "0",
+            "unit_price": "0,30 €",
+            "cost": "0,00 €"
+          }
+        ],
+        "contact_information": {
+          "name": "CPB SOFTWARE (GERMANY) GMBH",
+          "email": "germany@cpb-software.com",
+          "phone": "+49 9371 9786 0",
+          "address": "Im Bruch 3, 63897 Miltenberg"
+        },
+        "bank_details": {
+          "bank_name": "",
+          "account_number": "DE29 1234 5678 9012 3456 78",
+          "account_holder_name": ""
+        }
+      },
+      "output": "invoice.json"
+    },
+    "invoice.jpg": {
+      "status": "success",
+      "data": {
+        "invoice_number": "4649845",
+        "invoice_date": "08-03-2021",
+        "subtotal": "Rs. 34,914.52",
+        "taxes": "Rs. 5,184.80",
+        "discount": "Rs. 349.15",
+        "grandtotal": "Rs. 39,750.18",
+        "total_due_amount": "Rs. 39,750.18",
+        "work_or_equipment_details": [
+          {
+            "description": "ITEM NAME 2",
+            "quantity": "26",
+            "unit_price": "Rs. 235.52",
+            "cost": "Rs. 6,123.52"
+          },
+          {
+            "description": "ITEM NAME 3",
+            "quantity": "2",
+            "unit_price": "Rs. 658.00",
+            "cost": "Rs. 1,316.00"
+          },
+          {
+            "description": "ITEM NAME 4",
+            "quantity": "50",
+            "unit_price": "Rs. 485.00",
+            "cost": "Rs. 24,250.00"
+          },
+          {
+            "description": "ITEM NAME 5",
+            "quantity": "15",
+            "unit_price": "Rs. 215.00",
+            "cost": "Rs. 3,225.00"
+          }
+        ],
+        "contact_information": {
+          "name": "S.K.P.S DIGITAL",
+          "email": "example@mail.com",
+          "phone": "+919999999999",
+          "address": "Okhla Industrial Area, New Delhi-110020"
+        },
+        "bank_details": {
+          "bank_name": "",
+          "account_number": "0000000000000000",
+          "account_holder_name": "S.K.P.S DIGITAL"
+        }
+      },
+      "output": "invoice.json"
+    },
+    "invoice.png": {
+      "status": "success",
+      "data": {
+        "invoice_number": "0000354",
+        "invoice_date": "01/01/2019",
+        "subtotal": "$900",
+        "taxes": "",
+        "discount": "",
+        "grandtotal": "$900",
+        "total_due_amount": "$900",
+        "work_or_equipment_details": [
+          {
+            "description": "Item 1",
+            "quantity": "1",
+            "unit_price": "$100",
+            "cost": "$100"
+          },
+          {
+            "description": "Item 2",
+            "quantity": "1",
+            "unit_price": "$300",
+            "cost": "$300"
+          },
+          {
+            "description": "Item 3",
+            "quantity": "1",
+            "unit_price": "$500",
+            "cost": "$500"
+          }
+        ],
+        "contact_information": {
+          "name": "SCP Service",
+          "email": "",
+          "phone": "(218) 363-3799",
+          "address": "1632 Townline Ln NE Longville, Minnesota(MN), 56655"
+        },
+        "bank_details": {
+          "bank_name": "",
+          "account_number": "04USDLR023400545064",
+          "account_holder_name": ""
+        }
+      },
+      "output": "invoice.json"
+    }
+  }
+}
